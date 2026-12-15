@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact details | FixIt</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <span class="brand">FixIt</span>
+      <span>Community reporting</span>
+    </div>
+  </header>
+  <main>
+    <p class="step">Step 4 of 4</p>
+    <div class="progress" aria-hidden="true">
+      <span class="active"></span>
+      <span class="active"></span>
+      <span class="active"></span>
+      <span class="active"></span>
+    </div>
+    <h1>Your contact details</h1>
+    <p class="intro">Provide your contact details if you would like the Council to follow up on your report.</p>
+    <form>
+      <label class="choice" for="anonymous">
+        <input type="checkbox" id="anonymous" name="anonymous">
+        I would like to report anonymously
+      </label>
+      <p class="help">If you report anonymously, leave the contact fields blank. You will not receive personal updates.</p>
+      <label for="name">Full name</label>
+      <input class="contact-input" id="name" name="name" type="text" autocomplete="name" placeholder="Enter your name">
+      <label for="email">Email address</label>
+      <input class="contact-input" id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+      <section class="notice" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">Your privacy matters</h2>
+        <p>In the planned service, your personal information will only be used to manage your report and will not be displayed publicly.</p>
+      </section>
+      <div class="actions">
+        <button type="button" class="button secondary" disabled>Back</button>
+        <button type="button" class="button" disabled>Submit report</button>
+      </div>
+    </form>
+  </main>
+  <footer>FixIt | Static design preview. No information is sent.</footer>
+</body>
+</html>

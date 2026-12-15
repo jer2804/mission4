@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issue type | FixIt</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <span class="brand">FixIt</span>
+      <span>Community reporting</span>
+    </div>
+  </header>
+  <main>
+    <p class="step">Step 1 of 4</p>
+    <div class="progress" aria-hidden="true">
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <h1>What needs fixing?</h1>
+    <p class="intro">Choose the issue that best matches.</p>
+    <form>
+      <fieldset>
+        <legend>Issue type</legend>
+        <label class="choice"><input type="radio" name="issue" value="pothole"> Pothole</label>
+        <label class="choice"><input type="radio" name="issue" value="graffiti"> Graffiti</label>
+        <label class="choice"><input type="radio" name="issue" value="streetlight"> Broken streetlight</label>
+        <label class="choice"><input type="radio" name="issue" value="dumping"> Illegal rubbish dumping</label>
+        <label class="choice"><input type="radio" name="issue" value="other"> Other / not sure</label>
+      </fieldset>
+      <p class="help">Not a Council issue? Contact the appropriate service. For emergencies call 111.</p>
+      <div class="actions">
+        <button type="button" class="button secondary" disabled>Back</button>
+        <button type="button" class="button" disabled>Continue</button>
+      </div>
+    </form>
+  </main>
+  <footer>FixIt | Static design preview. No information is sent.</footer>
+</body>
+</html>

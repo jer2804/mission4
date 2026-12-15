@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issue details | FixIt</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <span class="brand">FixIt</span>
+      <span>Community reporting</span>
+    </div>
+  </header>
+  <main>
+    <p class="step">Step 2 of 4</p>
+    <div class="progress" aria-hidden="true">
+      <span class="active"></span>
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+    </div>
+    <h1>Describe the issue</h1>
+    <p class="intro">Tell us what you noticed.</p>
+    <form>
+      <label for="description">Description (required)</label>
+      <textarea id="description" name="description" required placeholder="What is damaged or needs attention?"></textarea>
+      <div class="upload">
+        <label for="photo">Photo (optional)</label>
+        <input id="photo" name="photo" type="file" accept="image/*" aria-describedby="photo-help">
+        <p class="help" id="photo-help">A photo helps the Council identify the issue. Avoid including personal information.</p>
+      </div>
+      <div class="actions">
+        <button type="button" class="button secondary" disabled>Back</button>
+        <button type="button" class="button" disabled>Continue</button>
+      </div>
+    </form>
+  </main>
+  <footer>FixIt | Static design preview. No information is sent.</footer>
+</body>
+</html>
